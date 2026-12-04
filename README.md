@@ -45,7 +45,7 @@ Supports: library, CLI tool, analyzer, game/app, and template repos without over
 
 | Item | Purpose |
 |------|---------|
-| `Directory.Build.props` / `.targets` | `net10.0`, packable defaults, artifacts layout |
+| `Directory.Build.props` / `.targets` | `net11.0`, packable defaults, artifacts layout |
 | `Directory.Packages.props` | Central package management (optional baseline) |
 | `build/version.json` + `version.props` | CalVer versioning |
 | `build/Novolis.Documentation.props` | README + XML doc policy for packable projects |

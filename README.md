@@ -49,7 +49,7 @@ Supports: library, CLI tool, analyzer, game/app, and template repos without over
 | `Directory.Packages.props` | Central package management (optional baseline) |
 | `build/version.json` + `version.props` | CalVer versioning |
 | `build/Novolis.Documentation.props` | README + XML doc policy for packable projects |
-| `nuget.config` | nuget.org + GitHub Packages (`Novolis.*` at `2026.1.*`) |
+| `nuget.config` | nuget.org + GitHub Packages (`Novolis.*` at `2027.0.*`) |
 | `.github/workflows/` | PR, merge, and release CI |
 | `docs/getting-started.md` | Documentation defaults checklist |
 
